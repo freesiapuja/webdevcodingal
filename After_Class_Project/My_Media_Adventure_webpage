@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>My Media Adventure</title>
+</head>
+
+<body>
+
+    <center>
+
+        <h1>My Media Adventure Webpage</h1>
+
+        <p>
+            Welcome to my fun webpage! Here, you can explore images, listen to music, watch a video, and play a game.
+        </p>
+
+        <hr>
+
+        <h2>Space mission gallery</h2>
+
+        <p>
+            These images show my exciting space adventure.
+        </p>
+
+        <img src=https://content.spacex.com/cms-assets/assets/Flight_14_Website_Mobile_3_fb8b462f51.jpg width="300" height="300">
+        <img src=https://thumbs.dreamstime.com/b/vibrant-artistic-depiction-colorful-planets-galactic-rings-outer-space-stunning-cartoon-style-artwork-presenting-424255339.jpg
+        width="280" height="300">
+        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKxER-Wm4UW-ooNG4mty2TsfNKD81-E4lC4mmP1XiWhg&s=10width="400" height="300">
+
+        <hr>
+
+        <h2>NO MUSIC AVAILABLE</h2>
+
+        <p>
+            Play the music and enjoy the aquatic animal video.
+        </p>
+
+        <audio controls loop>
+            <source src="music.mp3" type="audio/mpeg">
+            Your browser does not support the audio tag.
+        </audio>
+
+        <br><br>
+
+        <video width="500" height="350" controls poster="poster.png" loop>
+            <source src="">
+            Your browser does not support the video tag.
+        </video>
+
+        <hr>
+
+        <h2>Super game zone</h2>
+
+        <p>
+            Play this Scratch game directly inside the webpage.
+        </p>
+
+
+        <hr>
+
+        <h2>Mission complete!</h2>
+
+        <p>
+            I used image, audio, video, and iframe tags to make this HTML media webpage.
+        </p>
+
+    </center>
+
+</body>
+
+</html>
